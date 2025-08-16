@@ -1,0 +1,268 @@
+:root {
+    --cyan: #01ffbb;
+    --second: #f5d7ef;
+}
+
+
+*{
+    margin:0; padding:0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    outline: none; border:none;
+    text-decoration: none;
+    text-transform: none;
+    transition: .2s linear;
+}
+
+html{
+    font-size: 65.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+}
+
+section{
+    padding: 2rem 9%;
+}
+
+.heading{
+    text-align: center;
+    font-size: 2rem;
+    color:#333;
+    padding:1rem;
+    margin: 2rem 0;
+    background:rgba(81, 85, 82, 0.05);
+    
+}
+
+.heading span{
+    color:var(--cyan)
+}
+
+.btn{
+    color:#666;
+    background-color: #e0e0e0;
+    font-family: 'poppins', sans-serif;
+    border-radius: 30px;
+    border: 2px solid rgb(255,255, 255);
+    box-shadow: inset 4px 4px 10px #bcbcbc,
+   inset  -4px -4px 10px #ffffff;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+    padding:8px 16px;
+    cursor: pointer;
+    font-size: 1rem;
+
+}
+.btn:hover{
+    background-color: #bcbcbc;
+}
+
+header{
+    position: fixed;
+    top:0; left:0; right:0;
+    background:#fff;
+    padding:2rem 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+}
+
+header #toggler{
+    display: none;
+}
+
+header .fa-bars{
+    font-size: 3rem;
+    color:#333;
+    border-radius: .5rem;
+    padding:.5rem 1.5rem;
+    cursor: pointer;
+    border:.1rem solid rgba(0,0,0,.3);
+    display: none;
+}
+
+header .navbar {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+header .navbar a{
+    font-size: 2rem;
+    gap: 1rem;
+    padding: 1.5rem;
+    border: 2px solid transparent;
+    text-decoration: none; 
+    color:#666;
+}
+
+header .navbar a:hover{
+    color:var(--cyan);
+}
+
+#toggler{
+    display: none;
+}
+
+label[for="toggler"] {
+    font-size: 2rem;
+    cursor: pointer;
+    display: none;
+}
+
+.about{
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.subtitle{
+    font-size: 2rem;
+    font-weight: 600;
+    color: #333;
+    transition: .3s;
+}
+
+.subtitle:hover {
+    color: var(--cyan);
+}
+
+.titleme {
+    font-family: 'poppins', sans-serif;
+    font-size: 3rem;
+    font-weight: 600;
+    color: #333;
+    transition: .3s;
+    margin-top: 100px;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.titleme span{
+    color: var(--cyan);
+}
+
+.description {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    line-height: 2rem;
+    margin-top: 10px;
+    padding-right: 50px;
+}
+
+.image{
+    display: grid;
+    place-items: center;
+    margin-top: 100px;
+    width: 100%;
+}
+
+ .image img{
+    width: min(25rem, 90%);
+    border-radius: 50%;
+ }
+
+ .logo{
+    font-size: 2.5rem;
+    font-family: 'poppins';
+    font-weight: bold;
+    color:#333;
+    text-decoration: none;
+ }
+
+ .logo span{
+    color:#333;
+ }
+
+
+ .project-content{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: nowrap;
+    padding: 2rem;
+ }
+
+ .project h2{
+    font-size: 2.5rem;
+ }
+
+ .project span{
+    color: var(--cyan);
+ }
+
+ .figure {
+   width: 100px; 
+   background: var(--second);
+   box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+   border-radius: .5rem;
+    border: .1rem solid rgba(0,0,0,.1);
+    overflow: hidden;
+    padding: 0.5rem;
+ }
+
+ .figure img{
+    height: auto;
+    width: 100%;
+    display: block;
+}
+
+ .project .project-content{
+    flex: 2 2 40rem;
+    box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+    border-radius: .5rem;
+    border: .1rem solid rgba(0,0,0,.1);
+    position: relative;
+}
+
+
+.skill ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.skill li {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 750px){
+header .navbar{
+    position: absolute;
+    width: 100%;
+    height: calc(100vh - 85px);
+    left: -100%;
+    top: 100%;
+    background-color: #ffff;
+    flex-direction: column;
+    justify-content: center;
+    gap: 3rem;
+    transition: left 0.3s ease;
+    display: none;
+  }
+
+ header #toggler:checked ~ .navbar {
+  left: 0;
+  display: flex;
+}
+
+ header .fa-bars{
+        display: block;
+    }
+}
+
+.figure {
+    flex: 1 1 100%;
+}
+
+.project-content{
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.project-content .figure {
+    max-width: 100%;
+}
