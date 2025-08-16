@@ -229,6 +229,20 @@ label[for="toggler"] {
     margin-bottom: 8px;
 }
 
+.message{
+    padding: 1rem;
+    margin: 2rem 0;
+    background: rgba(81, 85, 82, 0.05);
+}
+
+footer {
+    background-color: #f5f5f5;
+    padding: 2rem 9%;
+    text-align: center;
+    color: #666;
+    font-size: 1.2rem;
+}
+
 @media (max-width: 750px){
 header .navbar{
     position: absolute;
